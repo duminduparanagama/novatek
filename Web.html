@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaTek Cloud Services</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0d1117;
+      color: #f0f6fc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #161b22;
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      color: #58a6ff;
+      font-size: 1.8rem;
+    }
+
+    nav a {
+      color: #f0f6fc;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #58a6ff;
+    }
+
+    .hero {
+      /* Replace with your own hero background if desired */
+      background: url('https://www.bitlyft.com/hubfs/Imported_Blog_Media/Cloud-security-as-a-service-header.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 2rem;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: #000000;
+      text-shadow: 0 0 10px rgba(88,166,255,0.7);
+      margin-bottom: 1rem;
+      animation: fadeInDown 1s ease;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      color: #000000;
+      max-width: 700px;
+      margin-bottom: 2rem;
+      animation: fadeInUp 1.2s ease;
+    }
+
+    .btn {
+      background: #58a6ff;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #58a6ff;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      color: #58a6ff;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #161b22;
+      padding: 1.5rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #161b22;
+      padding: 1.5rem;
+      text-align: center;
+      margin-top: 3rem;
+      color: #8b949e;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NovaTek</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Empowering the Future with Cloud Innovation</h2>
+    <p>NovaTek delivers secure, reliable, and scalable cloud solutions to help businesses thrive in the digital age.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  </section>
+
+  <section id="about">
+    <h2>Why Choose NovaTek?</h2>
+    <p>At NovaTek, we focus on innovation, reliability, and security. With a world-class team and cutting-edge infrastructure, our cloud services power companies worldwide.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="features">
+      <div class="card">
+        <img src="https://cdn.mos.cms.futurecdn.net/ARh9NFfprDoiihVLPZvMHE-1000-80.jpg.webp" alt="Cloud Hosting" />
+        <h3>Cloud Hosting</h3>
+        <p>Fast, secure, and scalable hosting solutions designed for performance and reliability.</p>
+      </div>
+      <div class="card">
+        <img src="https://www.dataprise.com/wp-content/uploads/bb-plugin/cache/Strengthening-Healthcare-Data-Security_Blog_550x550_PostImage-square-5f5e322e486ccd4c9892a9fe170782d9-x1fvmbud560l.jpg" alt="Data Security" />
+        <h3>Data Security</h3>
+        <p>Advanced security protocols safeguard your business data around the clock.</p>
+      </div>
+      <div class="card">
+        <!-- placeholder image -->
+        <img src="https://www.ifrahlaw.com/wp-content/uploads/bb-plugin/cache/istock-1387900612-1024x729-square-671473a20ec05bf6ddf133541c2fdf2f-.jpg" alt="AI Integration" />
+        <h3>AI Integration</h3>
+        <p>Leverage AI-powered tools and analytics to stay ahead of your competition.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@novatek.com | Phone: +1 800 555 1234</p>
+  </section>
+
+  <footer>
+    <p>© 2025 NovaTek Cloud Services. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
